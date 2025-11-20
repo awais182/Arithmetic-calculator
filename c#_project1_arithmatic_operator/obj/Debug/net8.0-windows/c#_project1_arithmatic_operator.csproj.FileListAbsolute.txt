@@ -1,0 +1,16 @@
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\bin\Debug\net8.0-windows\c#_project1_arithmatic_operator.exe
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\bin\Debug\net8.0-windows\c#_project1_arithmatic_operator.deps.json
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\bin\Debug\net8.0-windows\c#_project1_arithmatic_operator.runtimeconfig.json
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\bin\Debug\net8.0-windows\c#_project1_arithmatic_operator.dll
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\bin\Debug\net8.0-windows\c#_project1_arithmatic_operator.pdb
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c__project1_arithmatic_operator.Form1.resources
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.csproj.GenerateResource.cache
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.AssemblyInfoInputs.cache
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.AssemblyInfo.cs
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.csproj.CoreCompileInputs.cache
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.dll
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\refint\c#_project1_arithmatic_operator.dll
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.pdb
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\c#_project1_arithmatic_operator.genruntimeconfig.cache
+C:\Users\bscs4\Desktop\c#_project1_arithmatic_operator\c#_project1_arithmatic_operator\obj\Debug\net8.0-windows\ref\c#_project1_arithmatic_operator.dll
